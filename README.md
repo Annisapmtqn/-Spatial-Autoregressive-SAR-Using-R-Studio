@@ -64,6 +64,6 @@ Analisis dilakukan untuk menguji keberadaan autokorelasi spasial serta membandin
 
 ---
 
-## Insight Analitis
+## Insight Analisis
 Hasil menunjukkan bahwa mengabaikan ketergantungan spasial dapat menghasilkan estimasi yang kurang efisien.  
 Penggunaan model spasial terbukti meningkatkan akurasi dan ketepatan pemodelan, sehingga lebih relevan untuk analisis kebijakan berbasis wilayah.
