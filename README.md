@@ -52,7 +52,7 @@ Analisis dilakukan untuk menguji keberadaan autokorelasi spasial serta membandin
 
 ---
 
-## Hasil Utama
+## Hasil
 
 - Ditemukan autokorelasi spasial yang signifikan pada data stunting.
 - Kabupaten Wonosobo teridentifikasi sebagai wilayah **hotspot (high-high cluster)**.
